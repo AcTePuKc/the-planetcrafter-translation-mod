@@ -1,1 +1,1 @@
-Bulgarian localization for The Planet Crafter. Standalone BepInEx plugin that adds Bulgarian language support and loads translated UI and game text from labels.txt. Updated for The Planet Crafter v2.210 and the Magnetaris DLC. No additional translation mods or manual BepInEx.cfg edits are required. No original game files or localization dumps are included.
+Bulgarian localization for The Planet Crafter v2.210 and the Magnetaris DLC. Standalone BepInEx plugin. No additional translation mods required.
