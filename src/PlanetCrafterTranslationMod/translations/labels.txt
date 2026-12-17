@@ -2136,3 +2136,26 @@ GROUP_DESC_FloatingWater=Утолява частично жаждата ви
 GROUP_NAME_LaunchPlatform2=Стартова площадка T2
 GROUP_DESC_LaunchPlatform2=Позволява автоматично изработване и изстрелване на ракети. Поставете контейнери върху площадката и ги снабдете с необходимите материали, за да се изработват и изстрелват ракети автоматично.
 GROUP_NAME_Frog17Eggs=Хайвер от жаба Магнекс
+
+# Game v2.202 additions
+TERRASTAGE_EndOfAtmosphericDust=Край на атмосферния прах
+GROUP_NAME_Skin-25=Скафандър Смъгс
+GROUP_NAME_Skin-26=Скафандър Екларис
+GROUP_NAME_MagnetarLiquid=Течен магнетар
+GROUP_NAME_MagnetarOrganic=Плод на магнетар
+GROUP_NAME_MagnetarEnergyCell2=Енергийна клетка на магнетар T2
+GROUP_NAME_RocketMagneticStabilization1=Клетка на магнитосферата на Дайсън
+GROUP_DESC_RocketMagneticStabilization1=Елемент от магнитосферата на Дайсън, необходим за стабилизиране на планетата. За изграждането на магнитосферата са необходими голям брой такива клетки.
+GROUP_NAME_RocketMagneticStabilization2=Клетка на магнитосферата на Дайсън T2
+GROUP_DESC_RocketMagneticStabilization2=Елемент от магнитосферата на Дайсън, необходим за стабилизиране на планетата. Използвайте стартова площадка T2, за да ги изработвате автоматично и да изпращате големи количества в космоса.
+MULTIPLIER_MagneticStabilization=Множител на магнитната стабилизация
+Ui_MagnetismPlanetCompletion=Обща магнитна стабилизация на планетата:
+Ui_MagnetismOrbsCleaned=Брой отстранени плазмени кълба:
+Ui_MagnetismLightningDistance=Край на магнитните бури след:
+Ui_MagnetismDysonCompletion=Завършеност на магнитосферата на Дайсън:
+GROUP_NAME_ContainerMagnetism1=Склад за магнитни материали
+GROUP_DESC_ContainerMagnetism1=Голям контейнер за съхранение на магнитни материали
+GROUP_NAME_ReactivableOreExtractor2Ice=Екстрактор за лед с възможност за повторно активиране
+GROUP_NAME_ReactivableOreExtractor2Aluminium=Екстрактор за алуминий с възможност за повторно активиране
+GROUP_NAME_ReactivableFoodGenerator=Машина за ракетни двигатели с възможност за повторно активиране
+GROUP_NAME_ReactivableOreExtractor2RocketReactor=Машина за изработка с възможност за повторно активиране
