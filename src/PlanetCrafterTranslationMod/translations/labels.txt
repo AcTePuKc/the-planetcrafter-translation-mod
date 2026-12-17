@@ -2204,3 +2204,13 @@ GROUP_NAME_GoldenMagnetarisEffigie3=Златна статуетка
 GROUP_NAME_GoldenMagnetarisEffigie4=Златна статуетка
 GROUP_NAME_GoldenMagnetarisEffigie5=Златна статуетка
 GROUP_NAME_GoldenMagnetarisEffigie6=Златна статуетка
+
+# Game v2.203 additions
+GROUP_NAME_ReactivableDroneStation=Дрон станция с възможност за повторно активиране
+GROUP_NAME_ContainerMagnetism2=Склад за магнитни материали T2
+GROUP_DESC_ContainerMagnetism2=Много голям контейнер за съхранение на магнитни материали
+GROUP_NAME_Poster14=Постер N
+GROUP_NAME_Poster15=Постер O
+GROUP_NAME_Poster16=Постер P
+GROUP_NAME_Poster17=Постер Q
+GROUP_NAME_ReactivableLaunchPlatform2=Стартова площадка T2 с възможност за повторно активиране
