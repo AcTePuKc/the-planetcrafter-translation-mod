@@ -2227,3 +2227,12 @@ Ui_Reset_Constructions_Tooltip=Внимание, тази настройка н�
 
 # Game v2.205 additions
 GROUP_NAME_ReactivableMagnetismStabilizer1=Магнитен стабилизатор с възможност за повторно активиране
+
+# Game v2.207 additions
+GROUP_DESC_MagnetarEnergyCell=Може да се използва за повторно активиране на определени машини в света, точно както термоядрените енергийни клетки.
+GROUP_DESC_MagnetarEnergyCell2=Може да се използва за повторно активиране на определени машини в света, точно както термоядрените енергийни клетки.
+GROUP_NAME_JukeBox1=Джубокс
+GROUP_NAME_LanternFloor1=Подов фенер
+GROUP_NAME_CactusPot1=Кактус в саксия
+GROUP_NAME_MagnetarisDioramaSmugglers=Диорама на Магнетарис A
+GROUP_NAME_MagnetarisDioramaWardenStudy=Диорама на Магнетарис B
